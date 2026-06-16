@@ -1,0 +1,9 @@
+{
+  "keyword": "Info",
+  "fields": [
+    { "key": "name",    "value": "Michał" },
+    { "key": "surname", "value": "Pietraszko" },
+    { "key": "phone",   "value": "721 213 261" },
+    { "key": "email",   "value": "m.pietraszko17@gmail.com" }
+  ]
+}

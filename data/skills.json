@@ -1,0 +1,9 @@
+{
+  "keyword": "Skills",
+  "entries": [
+    { "name": "C++",             "level": "advanced" },
+    { "name": "Swift",           "level": "high" },
+    { "name": "UI/UX",           "level": "good" },
+    { "name": "Flutter, Python", "level": "good" }
+  ]
+}

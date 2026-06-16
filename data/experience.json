@@ -1,0 +1,114 @@
+{
+  "current": [
+    {
+      "starting": "Oct 2025",
+      "ending": "now",
+      "details": {
+        "isFulltime": true,
+        "position": "Senior Apple Low Level Engineer",
+        "level": "Senior Engineer",
+        "company": "NordVPN",
+        "description": "Working on {{low-level}} Apple platform integrations. Optimizing {{network stack}} performance and security primitives in {{Swift}} and {{C}}.",
+        "links": [],
+        "skills": ["Swift", "C", "Obj-C", "Network", "XCTest"]
+      }
+    },
+    {
+      "starting": "Nov 2025",
+      "ending": "now",
+      "details": {
+        "isFulltime": false,
+        "position": "Lead Architect and Engineer",
+        "level": "Lead Engineer",
+        "company": "NextKeg",
+        "description": "Designing system architecture for a {{beverage dispensing}} platform. Leading a small team, building {{embedded}} firmware and {{cloud}} backend.",
+        "links": [],
+        "skills": ["C++", "Python", "AWS", "Docker", "Embedded"]
+      }
+    }
+  ],
+  "history": [
+    {
+      "starting": "Aug 2023",
+      "ending": "Oct 2025",
+      "details": {
+        "isFulltime": true,
+        "position": "C++ Software Developer",
+        "level": "Senior Engineer",
+        "company": "Intellias",
+        "description": "Developing a caching library for map tiles using {{SQLite}}. Optimizing fetching in a multithreaded environment. Integration with IOS {{Swift}} mobile application via bridging {{Obj C++}} code. Technical interviews.",
+        "links": [],
+        "skills": ["C++ 14", "Swift", "SQLite", "Obj C++", "GTest", "GMock", "Conan"]
+      }
+    },
+    {
+      "starting": "Feb 2023",
+      "ending": "Aug 2023",
+      "details": {
+        "isFulltime": true,
+        "position": "Lead Architect and Engineer",
+        "level": "Senior Engineer",
+        "company": "xBerry",
+        "description": "Designing and implementing system encompassing {{mobile application}}, {{backend}}, {{cloud infrastructure}}, as well as master and slave controllers utilising {{Raspberry Pi}} and custom boards. Technical interviews.",
+        "links": [],
+        "skills": ["C++", "Flutter", "Python", "Figma", "Docker", "Flask", "Embedded"]
+      }
+    },
+    {
+      "starting": "Nov 2022",
+      "ending": "Feb 2023",
+      "details": {
+        "isFulltime": true,
+        "position": "IOS Software Developer",
+        "level": "Engineer",
+        "company": "Software Mind",
+        "description": "Maintaining and developing new features, fixing bugs and {{CI pipelines}} for {{MVVM}} applications.",
+        "links": [],
+        "skills": ["Swift", "SwiftUI", "SnapKit", "Realm", "Crashlytics", "Fastlane", "Firebase", "RxSwift", "Carthage"]
+      }
+    },
+    {
+      "starting": "Feb 2022",
+      "ending": "Nov 2022",
+      "details": {
+        "isFulltime": false,
+        "position": "Lead IOS Developer",
+        "level": "Engineer",
+        "company": "Meeting Application",
+        "description": "Maintaining and developing {{mobile application}} for event organisers and participants. Per-client customisations. Deploying to {{AppStore}}.",
+        "links": [
+          { "label": "Meeting App", "url": "https://apps.apple.com/us/app/meeting-application/id1458878667" },
+          { "label": "EUG 2022",    "url": "https://apps.apple.com/pl/app/eug2022/id1632307606" },
+          { "label": "WeRave",      "url": "https://apps.apple.com/in/app/werave-techno-music-community/id1596158400" }
+        ],
+        "skills": ["Swift", "Pods", "SnapKit", "Realm", "Crashlytics", "Fastlane", "Firebase", "RxSwift", "JWT", "OAuth"]
+      }
+    },
+    {
+      "starting": "May 2021",
+      "ending": "Nov 2022",
+      "details": {
+        "isFulltime": true,
+        "position": "C++ Software Developer",
+        "level": "Engineer",
+        "company": "xBerry",
+        "description": "Participating in three diverse projects spanning the {{IoT}}, {{automotive}}, and {{aviation}} sectors. Developing new software, maintaining legacy code, {{unit testing}}, and working with documentation.",
+        "links": [],
+        "skills": ["C++ 14/17", "GTest", "GMock", "Bash", "Docker", "QT", "QTest", "JLink", "gdb", "Linux", "MbedOS"]
+      }
+    },
+    {
+      "starting": "Aug 2018",
+      "ending": "May 2021",
+      "details": {
+        "isFulltime": true,
+        "position": "C++ Software Developer",
+        "level": "RnD Engineer",
+        "company": "Nokia Solutions and Networks",
+        "description": "{{5G BTS}} software development. Implementing new features, high level testing, maintaining complex flow control algorithm. Fault analysis and mentoring.",
+        "links": [],
+        "skills": ["C++ 14", "GTest", "GMock", "Bash", "Wireshark", "Linux", "gdb"]
+      }
+    }
+  ]
+}

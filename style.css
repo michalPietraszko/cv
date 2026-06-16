@@ -1,0 +1,279 @@
+:root {
+  --bg: #0c1024;
+  --card-grad: linear-gradient(232.5deg, rgb(37, 47, 75) 3.89%, rgba(17, 26, 54, 0.31) 83.89%);
+  --cyan: #8cd7f1;
+  --violet: #c98dff;
+  --mint: #69e1ba;
+  --grey: #a6b3c7;
+  --grey-soft: rgba(166, 179, 199, 0.7);
+  --white-soft: rgba(255, 255, 255, 0.7);
+  --light: #e1e4ea;
+  --text-body: rgba(208, 220, 238, 0.67);
+  --chip-bg: #22354d;
+  --badge-bg: #28224d;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  color: var(--grey);
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  min-height: 100%;
+  background: radial-gradient(ellipse at top right, #111A37 0%, #0E1322 100%) fixed;
+  overflow-x: hidden;
+}
+
+body {
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+  width: 100%;
+}
+.page { background: transparent; flex: 0 0 1440px; }
+
+.page {
+  position: relative;
+  width: 1440px;
+  height: 4130px;
+  overflow-x: visible;
+  overflow-y: clip;
+}
+
+/* decorative backgrounds */
+.bg { position: absolute; pointer-events: none; }
+.bg--top { left: 722px;   top: 498px;  width: 1200px; height: 1200px; background: url('assets/binary_top.png') center/contain no-repeat; }
+.bg--mid { left: -1293px; top: 3210px; width: 2355px; height: 2243px; background: url('assets/binary_mid.png') center/contain no-repeat; }
+
+/* ---------- top actions ---------- */
+.actions {
+  position: absolute;
+  left: 121px; top: 50px;
+  display: flex;
+  gap: 28px;
+  z-index: 10;
+}
+.action-link {
+  height: 24px;
+  padding: 0 0 0 26px;
+  display: inline-flex; align-items: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  position: relative;
+  letter-spacing: -0.24px;
+}
+.action-link::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 50%;
+  width: 18px; height: 18px;
+  margin-top: -9px;
+  background: var(--light);
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/><polyline points='7 10 12 15 17 10'/><line x1='12' y1='15' x2='12' y2='3'/></svg>") center/contain no-repeat;
+          mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/><polyline points='7 10 12 15 17 10'/><line x1='12' y1='15' x2='12' y2='3'/></svg>") center/contain no-repeat;
+}
+
+@media print {
+  @page { size: 1440px 4130px; margin: 0; }
+  html, body { background: #0E1322 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .actions { display: none !important; }
+  .page { width: 1440px; height: 4130px; overflow: visible; }
+}
+
+/* ---------- intro ---------- */
+.intro { position: absolute; left: 121px; top: 121px; width: 1199px; height: 613px; }
+
+.hello-img { position: absolute; left: 3px; top: 67px; width: 339px; height: 120px; }
+
+.intro-name {
+  position: absolute;
+  left: 0; top: 217px;
+  width: 584px; height: 91px;
+  font-size: 60px; font-weight: 400;
+  color: var(--cyan);
+  letter-spacing: -0.9px;
+}
+
+.intro-desc {
+  position: absolute;
+  left: 2px; top: 324px;
+  width: 553.5px; height: 289px;
+  font-size: 32px; font-weight: 400;
+  color: var(--grey-soft);
+  letter-spacing: -0.48px;
+  line-height: 1.2;
+}
+.intro-desc strong { font-weight: 500; color: var(--light); }
+
+/* code-style card (Info / Skills) */
+.code-card {
+  position: absolute;
+  background: var(--card-grad);
+  border-radius: 5px;
+  font-family: 'Ubuntu Mono', monospace;
+  font-size: 24px;
+  line-height: 1.235;
+  letter-spacing: -0.36px;
+  color: var(--grey);
+  white-space: pre;
+  padding: 43px 50px;
+}
+.code-card .kw  { color: var(--violet); }
+.code-card .br  { color: var(--grey); }
+.code-card .val { color: var(--cyan); }
+.code-card .row { display: grid; grid-template-columns: 230px 1fr; }
+.code-card.info .row { grid-template-columns: 185px 1fr; }
+.code-card.skills .row { grid-template-columns: 265px 1fr; }
+.code-card .row .lhs { color: var(--grey); }
+
+.code-card.info   { left: 599px; top: 0px;   width: 567px;     height: 274px; }
+.code-card.skills { left: 724px; top: 339px; width: 475.89px;  height: 274px; }
+
+/* ---------- experience ---------- */
+.experience { position: absolute; left: 0; top: 856px; width: 1440px; height: 2086px; }
+
+.section-title {
+  position: absolute;
+  left: 123px; top: 0;
+  width: 600px; height: 99px;
+  font-size: 60px; font-weight: 400;
+  color: var(--cyan);
+  letter-spacing: -0.9px;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 721px; top: 354px;
+  width: 4px; height: 1663px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #252F4B 0,
+    #252F4B 20px,
+    transparent 20px,
+    transparent 40px
+  );
+  opacity: 0.5;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 15%, #000 86%, transparent 100%);
+          mask-image: linear-gradient(to bottom, transparent 0%, #000 15%, #000 86%, transparent 100%);
+}
+
+.dot {
+  position: absolute;
+  width: 25px; height: 25px;
+  border-radius: 50%;
+  background: #0F1529;
+  border: 5px solid var(--cyan);
+}
+.dates {
+  position: absolute;
+  width: 96px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.235;
+  letter-spacing: -0.3px;
+  color: var(--text-body);
+  display: flex;
+  flex-direction: column;
+}
+.dates .end { color: var(--light); }
+.dates span { text-decoration: none; }
+
+/* job card */
+.job-card {
+  position: absolute;
+  background: var(--card-grad);
+  border-radius: 5px;
+  padding: 36px 50px 45px;
+  color: var(--grey);
+}
+.job-card .position {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--light);
+  letter-spacing: -0.3px;
+  margin-bottom: 6px;
+  padding-right: 120px;
+}
+.job-card .level,
+.job-card .company {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-body);
+  letter-spacing: -0.27px;
+  line-height: 1.45;
+}
+.job-card .desc {
+  margin-top: 22px;
+  margin-bottom: 22px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.52;
+  color: var(--text-body);
+  letter-spacing: -0.24px;
+  max-width: 375px;
+}
+.job-card .desc strong { font-weight: 600; color: var(--light); }
+.job-card .links { display: flex; gap: 24px; margin-bottom: 18px; }
+.job-card .chips { display: flex; flex-wrap: wrap; gap: 10px; max-width: 380px; }
+
+.chip {
+  height: 35px;
+  padding: 0 12px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--chip-bg);
+  border-radius: 17.5px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--mint);
+  letter-spacing: -0.24px;
+  white-space: nowrap;
+}
+
+.badge {
+  position: absolute;
+  top: 33px; right: 29px;
+  height: 35px; padding: 0 18px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 17.5px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.24px;
+}
+.badge.full,
+.badge.violet { background: var(--badge-bg);              color: var(--violet); }
+.badge.part,
+.badge.cyan   { background: rgba(39, 67, 109, 0.63);      color: var(--cyan); }
+
+.link {
+  height: 24px;
+  display: inline-flex; align-items: center;
+  gap: 8px;
+  background: transparent;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.24px;
+}
+.link svg { width: 16px; height: 16px; flex: 0 0 16px; color: var(--light); display: block; }
+
+/* ---------- projects ---------- */
+.projects { position: absolute; left: 0; top: 2934px; width: 1440px; height: 932px; }
+
+.projects .iphones {
+  position: absolute;
+  left: 757px; top: 249px;
+  width: 537px; height: 683px;
+  background: url('assets/iphones.png') center/contain no-repeat;
+}

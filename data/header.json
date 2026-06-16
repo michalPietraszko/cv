@@ -1,0 +1,6 @@
+{
+  "hello": "assets/hello.svg",
+  "name": "I'm Michał",
+  "description": "Software engineer with more than {{eight years}} of experience. Passionate about tackling complex projects in {{Mobile}}, {{IoT}}, and {{Embedded}} domains.",
+  "emphasis": ["eight years", "Mobile", "IoT", "Embedded"]
+}

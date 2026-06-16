@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "tag": "Mobile",
+      "tagStyle": "cyan",
+      "name": "Quiz Application Testownik",
+      "description": "Designed and implemented an iOS mobile application allowing users to create, modify and participate in quizzes.",
+      "skills": ["Swift", "Pods", "SnapKit", "RxSwift", "Figma", "Firebase", "Firestore"],
+      "links": [
+        { "label": "Youtube", "url": "https://www.youtube.com/watch?v=Ki9cJpH-ino" },
+        { "label": "Figma",   "url": "https://www.figma.com/file/vrdnIl63jF3AJdCZihjjfD/Testownik?type=design&node-id=363%3A72&t=gE7sRTOoAWnOgRvH-1" }
+      ]
+    },
+    {
+      "tag": "C++",
+      "tagStyle": "violet",
+      "name": "Demo Sensor Network",
+      "description": "Simple C++ showcase project to demonstrate some of the language features, challenges and good practices.",
+      "skills": ["C++ 17", "Boost", "Conan", "Premake"],
+      "links": [
+        { "label": "Github", "url": "https://github.com/michalPietraszko/Demo-Sensor-Network" }
+      ]
+    }
+  ]
+}
