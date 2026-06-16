@@ -8,9 +8,9 @@
         "position": "Senior Apple Low Level Engineer",
         "level": "Senior Engineer",
         "company": "NordVPN",
-        "description": "Working on {{low-level}} Apple platform integrations. Optimizing {{network stack}} performance and security primitives in {{Swift}} and {{C}}.",
+        "description": "Developing a library implementing Apple {{Network Extension}} for iOS and macOS apps. Rewriting {{integration testing}} API from scratch and wiring it into {{CI}}. Debugging network internals.",
         "links": [],
-        "skills": ["Swift", "C", "Obj-C", "Network", "XCTest"]
+        "skills": ["iOS", "macOS", "Network Extension", "Swift", "Cocoapods", "Swift-Testing", "XCTest", "XCUIAutomation"]
       }
     },
     {
@@ -21,9 +21,11 @@
         "position": "Lead Architect and Engineer",
         "level": "Lead Engineer",
         "company": "NextKeg",
-        "description": "Designing system architecture for a {{beverage dispensing}} platform. Leading a small team, building {{embedded}} firmware and {{cloud}} backend.",
-        "links": [],
-        "skills": ["C++", "Python", "AWS", "Docker", "Embedded"]
+        "description": "Maintaining and developing full product stack of {{mobile application}}, kiosk GUI, backend, {{UART}} microcontroller and {{AWS}} infrastructure. Introducing automated {{e2e testing}} and hotel {{PMS API}} integration. Expanding CI/CD automation.",
+        "links": [
+          { "label": "NextKeg", "url": "https://nextkeg.pl/en/" }
+        ],
+        "skills": ["Flutter", "Python", "Bash", "Socket.IO", "Flask", "JS", "HTML", "CSS", "AWS", "gitlab-ci", "UART", "Claude Code", "Figma"]
       }
     }
   ],

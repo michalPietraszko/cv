@@ -282,7 +282,7 @@ async function exportGraphicalPdf() {
   actions.style.visibility = '';
   const { jsPDF } = window.jspdf;
   const pdf = new jsPDF({ unit: 'px', format: [1440, PAGE_H], orientation: 'portrait', hotfixes: ['px_scaling'] });
-  pdf.addImage(canvas.toDataURL('image/jpeg', 0.92), 'JPEG', 0, 0, 1440, PAGE_H);
+  pdf.addImage(canvas.toDataURL('image/png'), 'PNG', 0, 0, 1440, PAGE_H, undefined, 'FAST');
 
   const pageRect = page.getBoundingClientRect();
   for (const a of page.querySelectorAll('a[href]')) {
